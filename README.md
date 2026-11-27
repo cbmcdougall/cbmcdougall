@@ -7,7 +7,9 @@
 - I graduated from the University of St Andrews in June 2020 with a first-class MPhys in Astrophysics.
 - During university, I gained experience working with numerical simulations and data analysis in Fortran90, Python, and Mathematica.
 - I undertook a 13-week training course in full-stack software development at La Fosse Academy (formerly Futreproof) from September 2021 to December 2021.
-- I am now employed by La Fosse Academy (formerly Futreproof) on a 2-year placement with one of their partner companies.
+- I was then employed by La Fosse Academy (formerly Futreproof) as a Junior Software Developer with one of their partner companies.
+
+Nowadays, I'm working as a Test Engineer rather than as a Software Developer, but I still dabble with coding projects and personal scripts here and there.
 
 <table>
     <tr><th colspan="6">Technical Skills</th></tr>
@@ -58,11 +60,3 @@ I have a second account on Github [here](https://github.com/Fellshadow) which I 
   - 🎮 Playing videogames (mainly RPGs and roguelites/roguelikes)
   - 🎼 Listening to / playing music (I played xylophone and tenor horn in high school, currently electric guitar 🎸)
 - I am a huge Tolkien nerd! 🧙‍♂️
-
-------
-
-### Contact Info
-
-- [Portfolio](https://calum-mcdougall.netlify.app/)
-- [LinkedIn](https://www.linkedin.com/in/calum-mcdougall-07539b227/)
-- [Email](mailto:c_mcdougall97@yahoo.co.uk)
